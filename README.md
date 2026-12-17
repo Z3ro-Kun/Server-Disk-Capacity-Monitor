@@ -42,7 +42,7 @@ for an audit against the PDF.
 3. **A test that proved nothing.** The code compares `remaining * N <= max_days * growth` to avoid
    rounding, but the first test for this also passed with plain division. It now uses a case where
    division misses the alert (10 GB over 3 days, 20 GB left, limit 6).
-4. **Gaps in the tests.** Of 33 deliberate bugs added one at a time (such as `>=` to `>`), 6 went
+4. **Gaps in the tests.** Of 33 deliberate bugs added one at a time (such as `>=` to `>`), initially 6 went
    unnoticed. Tests were added or fixed until all 33 were caught.
 
 The rule functions also matched a brute-force version on 20,000 random histories. The assistant wrote
